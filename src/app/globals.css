@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-white: 0 0% 100%;
+
+  --color-blue-100: 212 96% 94%;
+  --color-blue-200: 212 92% 86%;
+  --color-blue-300: 212 88% 74%;
+  --color-blue-400: 212 82% 60%;
+  --color-blue-500: 212 78% 46%;
+  --color-blue-600: 212 80% 38%;
+  --color-blue-700: 212 82% 30%;
+  --color-blue-800: 212 84% 22%;
+  --color-blue-900: 212 86% 15%;
+
+  --color-grey-50: 215 25% 97%;
+  --color-grey-100: 215 22% 94%;
+  --color-grey-200: 215 20% 88%;
+  --color-grey-300: 215 17% 78%;
+  --color-grey-400: 215 14% 62%;
+  --color-grey-500: 215 14% 46%;
+  --color-grey-600: 215 18% 34%;
+  --color-grey-700: 215 22% 24%;
+  --color-grey-800: 215 28% 16%;
+  --color-grey-900: 215 34% 10%;
+
+  --color-amber-400: 38 96% 62%;
+  --color-amber-500: 36 96% 52%;
+  --color-amber-600: 32 92% 44%;
+
+  --shadow-1: 0 1px 2px hsl(215 34% 10% / 0.06), 0 1px 1px hsl(215 34% 10% / 0.04);
+  --shadow-2: 0 4px 10px hsl(215 34% 10% / 0.08), 0 1px 3px hsl(215 34% 10% / 0.06);
+  --shadow-3: 0 8px 20px hsl(215 34% 10% / 0.12), 0 2px 6px hsl(215 34% 10% / 0.08);
+  --shadow-4: 0 14px 28px hsl(215 34% 10% / 0.16), 0 4px 10px hsl(215 34% 10% / 0.1);
+  --shadow-5: 0 20px 40px hsl(215 34% 10% / 0.22), 0 6px 14px hsl(215 34% 10% / 0.12);
+}
+
+@layer base {
+  html {
+    font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: hsl(var(--color-grey-700));
+    background-color: hsl(var(--color-white));
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.6;
+    font-weight: 400;
+    color: hsl(var(--color-grey-700));
+    background-color: hsl(var(--color-white));
+    text-align: left;
+  }
+
+  h1,
+  h2,
+  h3 {
+    color: hsl(var(--color-grey-900));
+    margin: 0;
+  }
+
+  h1 {
+    font-size: 36px;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    font-weight: 700;
+  }
+
+  @media (min-width: 768px) {
+    h1 {
+      font-size: 48px;
+    }
+  }
+
+  h2 {
+    font-size: 24px;
+    line-height: 1.2;
+    font-weight: 700;
+  }
+
+  @media (min-width: 768px) {
+    h2 {
+      font-size: 30px;
+    }
+  }
+
+  h3 {
+    font-size: 20px;
+    line-height: 1.35;
+    font-weight: 600;
+  }
+
+  p {
+    max-width: 65ch;
+  }
+
+  a,
+  button,
+  summary,
+  input,
+  textarea {
+    transition-property: color, background-color, opacity;
+    transition-duration: 150ms;
+    transition-timing-function: ease-out;
+  }
+
+  :focus-visible {
+    outline: 2px solid hsl(var(--color-blue-500));
+    outline-offset: 2px;
+  }
+}
+
+.eyebrow {
+  font-size: 12px;
+  line-height: 1.4;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: hsl(var(--color-grey-500));
+}
+
+.sticky-call-bar {
+  padding-bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+}
