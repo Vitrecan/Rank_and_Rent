@@ -49,24 +49,24 @@ export const siteConfig: SiteConfig = {
   // CONFIRM WITH PLUMBER BEFORE LAUNCH
   trustPoints: [
     {
-      title: "Licensed NSW plumbers",
+      title: "Upfront quote before work starts",
       description:
-        "Every job is carried out by a licensed plumber working to NSW plumbing standards.",
+        "We inspect the burst pipe and give you a clear price to approve before any repair begins.",
     },
     {
-      title: "Fixed price quoted before work starts",
+      title: "Direct phone guidance",
       description:
-        "You get the full repair price upfront and agree to it before any work begins.",
+        "Call us for step-by-step help turning off your water meter and hot water unit while we arrange attendance.",
     },
     {
-      title: "Local to The Hills District",
+      title: "Available 24 hours, 7 days",
       description:
-        "Based in Rouse Hill so we know the local estates, water pressure zones and pipework.",
+        "We take urgent burst pipe calls day and night across Rouse Hill and surrounding suburbs.",
     },
     {
-      title: "Photos and a written summary of every repair",
+      title: "Clear summary of work",
       description:
-        "We take clear photos of the burst pipe and write down what was fixed for your records or insurer.",
+        "Once the pipe is repaired and tested, we explain what failed and what was replaced.",
     },
   ],
 };

@@ -63,7 +63,7 @@ export const posts: PostItem[] = [
         ],
       },
       {
-        heading: "Minute nine to ten: call a licensed local plumber",
+        heading: "Minute nine to ten: call a local plumber",
         paragraphs: [
           "When water is stopped and electrics are safe, call our [[service:emergency-burst-pipe-plumber|emergency burst pipe plumber]] line. Tell us what suburb you are in, whether the meter valve shut off completely, and whether the burst looks like a flexi hose, a wall pipe or an outside line. If you are in a two-storey home in [[location:kellyville-ridge|Kellyville Ridge]] or nearby, mention whether water came through an upstairs floor so we bring the right wall and ceiling access tools.",
           "If you rent your home in NSW, remember that a burst water service counts as an urgent repair under NSW tenancy rules. Contact your real estate agent or landlord straight after shutting off the meter so they can authorise the [[service:burst-pipe-repair|burst pipe repair]] without delay.",

@@ -13,30 +13,30 @@ import { buildPageMetadata, buildPlumberJsonLd } from "@/lib/seo";
 export const metadata = buildPageMetadata({
   title: `Burst Pipe Repair Rouse Hill | ${siteConfig.name}`,
   description:
-    "Emergency burst pipe repair in Rouse Hill NSW 2155 and The Hills District. Open 24 hours, 7 days. Fixed upfront quotes, call now or request a callback.",
+    "Burst pipe repair in Rouse Hill NSW 2155 and surrounding suburbs. Open 24 hours, 7 days. Call now for shut-off help or request a callback.",
   path: "/",
 });
 
 const callSteps = [
   {
-    title: "Speak straight to a local plumber",
+    title: "Call for immediate shut-off help",
     description:
-      "You talk directly with someone who knows Rouse Hill plumbing, not an interstate call centre. Tell us where water is coming from and we will confirm the isolation steps right on the call.",
+      "Tell us where the water is coming from and we will talk you through turning off your main meter tap and hot water unit.",
   },
   {
-    title: "Confirm attendance and shut down safely",
+    title: "Confirm your address and attendance",
     description:
-      "We take your street address and tell you clearly when we are heading out, while making sure your mains tap and hot water unit are safely turned off.",
+      "We take your street details in Rouse Hill or nearby suburbs and let you know when we can attend.",
   },
   {
-    title: "Inspect the break and agree on a fixed price",
+    title: "Inspect the pipe and approve the quote",
     description:
-      "On site, we trace the burst pipe, explain what failed and give you a fixed written price for the repair before any tools come out.",
+      "On site, we locate the split section, explain the cause and give you an upfront price before starting repairs.",
   },
   {
-    title: "Repair, pressure test and document",
+    title: "Repair and pressure test",
     description:
-      "We cut out the split section, fit compliant pipework, test the line at full mains pressure and leave you with photos and a written repair note.",
+      "We replace the damaged section, test the line at mains pressure and confirm there are no further leaks.",
   },
 ];
 
@@ -114,13 +114,12 @@ export default function HomePage() {
                 Burst pipe repair in Rouse Hill, day or night
               </h1>
               <p className="text-18 text-blue-100 m-0 mb-16">
-                Water escaping inside a wall, ceiling or front yard needs to be
-                stopped before it ruins plasterboard, flooring and cabinetry.
+                Water escaping inside a wall, ceiling or front yard can quickly
+                damage plasterboard, flooring and cabinetry.
               </p>
               <p className="text-16 text-blue-100 m-0 mb-32">
-                Call our local Rouse Hill plumbing line directly for step-by-step
-                shut-off guidance and a fixed upfront repair quote before work
-                starts.
+                Call our Rouse Hill line for step-by-step shut-off guidance and
+                an upfront repair quote before work starts.
               </p>
               <div className="flex flex-wrap items-center gap-16">
                 <Button href={phoneHref} variant="primary">
