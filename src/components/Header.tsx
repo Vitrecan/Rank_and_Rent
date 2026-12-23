@@ -15,7 +15,7 @@ export function Header() {
   const phoneHref = getPhoneHref();
 
   return (
-    <header className="relative bg-white">
+    <header className="relative bg-white border-b border-grey-200">
       <Container>
         <div className="flex items-center justify-between gap-16 py-12">
           <Link

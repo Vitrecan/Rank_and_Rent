@@ -42,11 +42,16 @@ const config: Config = {
     },
     fontFamily: {
       sans: [
+        "var(--font-body)",
+        "Roboto",
         "-apple-system",
         '"Segoe UI"',
-        "Roboto",
-        '"Helvetica Neue"',
         "Arial",
+        "sans-serif",
+      ],
+      heading: [
+        "var(--font-heading)",
+        '"Barlow Semi Condensed"',
         "sans-serif",
       ],
     },
@@ -96,7 +101,7 @@ const config: Config = {
       none: "none",
       full: "100%",
       prose: "65ch",
-      container: "1120px",
+      container: "1200px",
     },
     extend: {
       transitionDuration: {

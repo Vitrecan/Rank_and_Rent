@@ -5,30 +5,30 @@
 :root {
   --color-white: 0 0% 100%;
 
-  --color-blue-100: 212 96% 94%;
-  --color-blue-200: 212 92% 86%;
-  --color-blue-300: 212 88% 74%;
-  --color-blue-400: 212 82% 60%;
-  --color-blue-500: 212 78% 46%;
-  --color-blue-600: 212 80% 38%;
-  --color-blue-700: 212 82% 30%;
-  --color-blue-800: 212 84% 22%;
-  --color-blue-900: 212 86% 15%;
+  --color-blue-100: 198 100% 92%;
+  --color-blue-200: 198 96% 82%;
+  --color-blue-300: 198 94% 68%;
+  --color-blue-400: 198 100% 59%;
+  --color-blue-500: 198 100% 59%;
+  --color-blue-600: 198 94% 49%;
+  --color-blue-700: 198 94% 40%;
+  --color-blue-800: 222 18% 13%;
+  --color-blue-900: 225 20% 8%;
 
-  --color-grey-50: 215 25% 97%;
-  --color-grey-100: 215 22% 94%;
-  --color-grey-200: 215 20% 88%;
-  --color-grey-300: 215 17% 78%;
-  --color-grey-400: 215 14% 62%;
-  --color-grey-500: 215 14% 46%;
-  --color-grey-600: 215 18% 34%;
-  --color-grey-700: 215 22% 24%;
-  --color-grey-800: 215 28% 16%;
-  --color-grey-900: 215 34% 10%;
+  --color-grey-50: 180 14% 96%;
+  --color-grey-100: 210 14% 97%;
+  --color-grey-200: 210 14% 89%;
+  --color-grey-300: 210 12% 78%;
+  --color-grey-400: 215 10% 58%;
+  --color-grey-500: 222 8% 32%;
+  --color-grey-600: 210 8% 26%;
+  --color-grey-700: 189 4% 31%;
+  --color-grey-800: 222 18% 13%;
+  --color-grey-900: 225 20% 8%;
 
-  --color-amber-400: 38 96% 62%;
-  --color-amber-500: 36 96% 52%;
-  --color-amber-600: 32 92% 44%;
+  --color-amber-400: 198 100% 68%;
+  --color-amber-500: 198 100% 59%;
+  --color-amber-600: 198 94% 49%;
 
   --shadow-1: 0 1px 2px hsl(215 34% 10% / 0.06), 0 1px 1px hsl(215 34% 10% / 0.04);
   --shadow-2: 0 4px 10px hsl(215 34% 10% / 0.08), 0 1px 3px hsl(215 34% 10% / 0.06);
@@ -39,7 +39,7 @@
 
 @layer base {
   html {
-    font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-family: var(--font-body), "Roboto", -apple-system, "Segoe UI", Arial, sans-serif;
     font-size: 16px;
     line-height: 1.6;
     color: hsl(var(--color-grey-700));
@@ -49,7 +49,8 @@
 
   body {
     margin: 0;
-    font-size: 16px;
+    font-family: var(--font-body), "Roboto", -apple-system, "Segoe UI", Arial, sans-serif;
+    font-size: 17px;
     line-height: 1.6;
     font-weight: 400;
     color: hsl(var(--color-grey-700));
@@ -59,7 +60,12 @@
 
   h1,
   h2,
-  h3 {
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading), "Barlow Semi Condensed", sans-serif;
+    text-transform: uppercase;
     color: hsl(var(--color-grey-900));
     margin: 0;
   }
