@@ -7,7 +7,8 @@ import { MobileMenu } from "@/components/MobileMenu";
 const navLinks = [
   { label: "Services", href: "/services" },
   { label: "Areas", href: "/areas" },
-  { label: "Blog", href: "/blog" },
+  { label: "About Us", href: "/about" },
+  { label: "Reviews", href: "/reviews" },
   { label: "Contact", href: "/contact" },
 ];
 

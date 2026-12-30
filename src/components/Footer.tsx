@@ -105,6 +105,18 @@ export function Footer() {
               )}
               <div className="flex flex-wrap gap-16 pt-8">
                 <Link
+                  href="/about"
+                  className="inline-flex items-center py-12 text-grey-300 hover:text-white underline underline-offset-4"
+                >
+                  About us
+                </Link>
+                <Link
+                  href="/reviews"
+                  className="inline-flex items-center py-12 text-grey-300 hover:text-white underline underline-offset-4"
+                >
+                  Customer reviews
+                </Link>
+                <Link
                   href="/blog"
                   className="inline-flex items-center py-12 text-grey-300 hover:text-white underline underline-offset-4"
                 >
@@ -114,7 +126,7 @@ export function Footer() {
                   href="/contact"
                   className="inline-flex items-center py-12 text-grey-300 hover:text-white underline underline-offset-4"
                 >
-                  Contact and callback
+                  Contact and quote
                 </Link>
               </div>
             </div>

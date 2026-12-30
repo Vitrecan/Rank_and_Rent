@@ -97,7 +97,6 @@ export default function HomePage() {
   const phoneHref = getPhoneHref();
   const showReviews =
     siteConfig.showReviews && siteConfig.reviews.length > 0;
-  const callbackTone = showReviews ? "white" : "grey";
 
   return (
     <>
@@ -107,9 +106,14 @@ export default function HomePage() {
         <Container>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-32 lg:gap-48 items-start">
             <div className="lg:col-span-7">
-              <p className="text-12 font-semibold uppercase tracking-[0.06em] text-blue-100 m-0 mb-16">
-                Rouse Hill and The Hills District
-              </p>
+              <div className="inline-flex flex-wrap items-center gap-8 mb-16">
+                <span className="rounded bg-amber-500 px-12 py-4 text-12 font-bold uppercase tracking-[0.06em] text-grey-900">
+                  24/7 Emergency Plumber
+                </span>
+                <span className="rounded bg-blue-800 border border-blue-700 px-12 py-4 text-12 font-semibold uppercase tracking-[0.06em] text-blue-100">
+                  Rouse Hill &amp; Hills District
+                </span>
+              </div>
               <h1 className="text-white mb-24">
                 Burst pipe repair in Rouse Hill, day or night
               </h1>
@@ -117,17 +121,37 @@ export default function HomePage() {
                 Water escaping inside a wall, ceiling or front yard can quickly
                 damage plasterboard, flooring and cabinetry.
               </p>
-              <p className="text-16 text-blue-100 m-0 mb-32">
+              <p className="text-16 text-blue-100 m-0 mb-24">
                 Call our Rouse Hill line for step-by-step shut-off guidance and
                 an upfront repair quote before work starts.
               </p>
+
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-12 list-none p-0 m-0 mb-32 text-14 font-semibold text-white">
+                <li className="flex items-center gap-8">
+                  <span className="text-amber-400" aria-hidden="true">✓</span>
+                  <span>Upfront quote before work starts</span>
+                </li>
+                <li className="flex items-center gap-8">
+                  <span className="text-amber-400" aria-hidden="true">✓</span>
+                  <span>Licensed &amp; insured NSW tradies</span>
+                </li>
+                <li className="flex items-center gap-8">
+                  <span className="text-amber-400" aria-hidden="true">✓</span>
+                  <span>Fast local Hills District response</span>
+                </li>
+                <li className="flex items-center gap-8">
+                  <span className="text-amber-400" aria-hidden="true">✓</span>
+                  <span>Clean, pressure-tested repairs</span>
+                </li>
+              </ul>
+
               <div className="flex flex-wrap items-center gap-16">
                 <Button href={phoneHref} variant="primary">
                   <PhoneIcon />
                   <span>Call {siteConfig.phone}</span>
                 </Button>
-                <Button href="#callback" variant="on-dark">
-                  or request a callback
+                <Button href="#services" variant="on-dark">
+                  Explore Services
                 </Button>
               </div>
               {siteConfig.hours && (
@@ -138,73 +162,62 @@ export default function HomePage() {
               )}
             </div>
 
-            <aside
-              aria-label="Immediate steps while waiting"
-              className="lg:col-span-5 rounded bg-blue-800 p-24 md:p-32"
-            >
-              <h2 className="text-20 font-semibold text-white mb-16">
-                While you wait
+            <div className="lg:col-span-5" id="callback">
+              <CallbackForm />
+            </div>
+          </div>
+        </Container>
+      </Section>
+
+      <Section tone="grey">
+        <Container>
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-16 mb-32">
+            <div>
+              <p className="text-12 font-bold uppercase tracking-[0.06em] text-blue-600 m-0 mb-8">
+                On the Tools
+              </p>
+              <h2 className="text-grey-900 m-0">
+                Real local workmanship across the Hills District
               </h2>
-              <ol className="flex flex-col gap-16 list-none p-0 m-0">
-                <li className="flex gap-12 items-start">
-                  <span
-                    aria-hidden="true"
-                    className="text-16 font-bold text-blue-200 shrink-0"
-                  >
-                    1.
-                  </span>
-                  <div>
-                    <p className="text-16 font-semibold text-white m-0 mb-4">
-                      Turn the water off at the meter or main tap
-                    </p>
-                    <p className="text-14 text-blue-100 m-0">
-                      Turn the street isolation valve clockwise until it stops,
-                      then open a low garden tap to bleed pressure.{" "}
-                      <Link
-                        href="/blog/how-to-turn-off-your-water-at-the-meter"
-                        className="text-blue-100 hover:text-white underline underline-offset-4"
-                      >
-                        Meter shut-off guide
-                      </Link>
-                    </p>
-                  </div>
-                </li>
-                <li className="flex gap-12 items-start">
-                  <span
-                    aria-hidden="true"
-                    className="text-16 font-bold text-blue-200 shrink-0"
-                  >
-                    2.
-                  </span>
-                  <div>
-                    <p className="text-16 font-semibold text-white m-0 mb-4">
-                      Switch off the hot water system
-                    </p>
-                    <p className="text-14 text-blue-100 m-0">
-                      Close the cold inlet tap under your tank or continuous-flow
-                      unit and switch off its power or gas supply.
-                    </p>
-                  </div>
-                </li>
-                <li className="flex gap-12 items-start">
-                  <span
-                    aria-hidden="true"
-                    className="text-16 font-bold text-blue-200 shrink-0"
-                  >
-                    3.
-                  </span>
-                  <div>
-                    <p className="text-16 font-semibold text-white m-0 mb-4">
-                      Call us and tell us what you can see
-                    </p>
-                    <p className="text-14 text-blue-100 m-0">
-                      Let us know whether the water stopped at the meter and
-                      where the leak is coming from.
-                    </p>
-                  </div>
-                </li>
-              </ol>
-            </aside>
+            </div>
+            <Link
+              href="/about"
+              className="text-14 font-semibold text-blue-600 hover:text-blue-700 underline underline-offset-4 shrink-0"
+            >
+              About our team →
+            </Link>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-24">
+            <figure className="m-0 rounded overflow-hidden bg-white border border-grey-200 shadow-1">
+              <img
+                src="/images/hero-plumber.jpg"
+                alt="Licensed plumber inspecting copper water pipes under a kitchen sink"
+                className="w-full h-[220px] object-cover block"
+              />
+              <figcaption className="p-16 text-14 font-semibold text-grey-800">
+                Under-sink &amp; internal leak diagnostics
+              </figcaption>
+            </figure>
+            <figure className="m-0 rounded overflow-hidden bg-white border border-grey-200 shadow-1">
+              <img
+                src="/images/pipe-repair.jpg"
+                alt="Freshly installed copper and PEX water pipes neatly mounted along a brick wall"
+                className="w-full h-[220px] object-cover block"
+              />
+              <figcaption className="p-16 text-14 font-semibold text-grey-800">
+                Neat copper &amp; PEX pipe replacements
+              </figcaption>
+            </figure>
+            <figure className="m-0 rounded overflow-hidden bg-white border border-grey-200 shadow-1">
+              <img
+                src="/images/tradie-van.jpg"
+                alt="Local plumbing service van parked in a Hills District driveway"
+                className="w-full h-[220px] object-cover block"
+              />
+              <figcaption className="p-16 text-14 font-semibold text-grey-800">
+                Stocked vans ready for local callouts
+              </figcaption>
+            </figure>
           </div>
         </Container>
       </Section>
@@ -429,52 +442,6 @@ export default function HomePage() {
           </Container>
         </Section>
       )}
-
-      <Section tone={callbackTone} id="callback">
-        <Container>
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-32 lg:gap-48 items-start">
-            <div className="lg:col-span-5">
-              <p className="eyebrow m-0 mb-8">Get help now</p>
-              <h2 className="mb-16">Call directly or request a callback</h2>
-              <p className="text-16 text-grey-700 m-0 mb-24">
-                If water is escaping right now, phone us straight away so we can
-                talk you through shutting off the main tap and book your repair.
-              </p>
-
-              <p className="m-0 mb-12">
-                <a
-                  href={phoneHref}
-                  className="inline-flex items-center gap-8 py-8 text-24 md:text-30 font-bold text-grey-900 hover:text-blue-700 underline underline-offset-4"
-                >
-                  <PhoneIcon />
-                  <span>{siteConfig.phone}</span>
-                </a>
-              </p>
-
-              {siteConfig.hours && (
-                <p className="text-16 text-grey-700 m-0 mb-8">
-                  Open {siteConfig.hours}
-                </p>
-              )}
-
-              {siteConfig.email && (
-                <p className="text-16 text-grey-700 m-0">
-                  <a
-                    href={`mailto:${siteConfig.email}`}
-                    className="text-blue-600 hover:text-blue-700 underline underline-offset-4"
-                  >
-                    {siteConfig.email}
-                  </a>
-                </p>
-              )}
-            </div>
-
-            <div className="lg:col-span-7">
-              <CallbackForm />
-            </div>
-          </div>
-        </Container>
-      </Section>
     </>
   );
 }

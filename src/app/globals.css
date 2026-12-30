@@ -5,30 +5,30 @@
 :root {
   --color-white: 0 0% 100%;
 
-  --color-blue-100: 198 100% 92%;
-  --color-blue-200: 198 96% 82%;
-  --color-blue-300: 198 94% 68%;
-  --color-blue-400: 198 100% 59%;
-  --color-blue-500: 198 100% 59%;
-  --color-blue-600: 198 94% 49%;
-  --color-blue-700: 198 94% 40%;
-  --color-blue-800: 222 18% 13%;
-  --color-blue-900: 225 20% 8%;
+  --color-blue-100: 214 75% 93%;
+  --color-blue-200: 214 70% 82%;
+  --color-blue-300: 214 72% 65%;
+  --color-blue-400: 214 78% 52%;
+  --color-blue-500: 214 80% 46%;
+  --color-blue-600: 214 82% 38%;
+  --color-blue-700: 216 84% 30%;
+  --color-blue-800: 220 38% 15%;
+  --color-blue-900: 222 42% 10%;
 
-  --color-grey-50: 180 14% 96%;
-  --color-grey-100: 210 14% 97%;
-  --color-grey-200: 210 14% 89%;
-  --color-grey-300: 210 12% 78%;
-  --color-grey-400: 215 10% 58%;
-  --color-grey-500: 222 8% 32%;
-  --color-grey-600: 210 8% 26%;
-  --color-grey-700: 189 4% 31%;
-  --color-grey-800: 222 18% 13%;
-  --color-grey-900: 225 20% 8%;
+  --color-grey-50: 210 20% 97%;
+  --color-grey-100: 210 18% 95%;
+  --color-grey-200: 210 15% 88%;
+  --color-grey-300: 210 13% 76%;
+  --color-grey-400: 215 10% 56%;
+  --color-grey-500: 220 10% 34%;
+  --color-grey-600: 220 12% 26%;
+  --color-grey-700: 220 14% 22%;
+  --color-grey-800: 220 32% 14%;
+  --color-grey-900: 222 40% 10%;
 
-  --color-amber-400: 198 100% 68%;
-  --color-amber-500: 198 100% 59%;
-  --color-amber-600: 198 94% 49%;
+  --color-amber-400: 40 96% 58%;
+  --color-amber-500: 38 95% 50%;
+  --color-amber-600: 34 94% 42%;
 
   --shadow-1: 0 1px 2px hsl(215 34% 10% / 0.06), 0 1px 1px hsl(215 34% 10% / 0.04);
   --shadow-2: 0 4px 10px hsl(215 34% 10% / 0.08), 0 1px 3px hsl(215 34% 10% / 0.06);
